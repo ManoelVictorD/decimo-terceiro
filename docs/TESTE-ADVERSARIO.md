@@ -35,6 +35,7 @@
 | 12 | Pagar a dívida além do saldo devedor | Paga só o que deve (R$ 900); não cria crédito |
 | 13 | 4 seeds × sempre a pior escolha | Placar sempre em 0–1000, saldo sempre ≥ 0 |
 | 14 | Fuzz: 200 jogos aleatórios (salário, meses, dependentes, seed e escolhas aleatórios) | Todos terminam com final válido, saldo ≥ 0, placar em 0–1000 |
+| 15 | `calcularIRRF(Infinity, 0, 0)` — função não-total devolvia `Infinity` (auditoria 11/12, pass 3) | ⚠️ ENCONTRADO E CORRIGIDO — agora devolve 0, com a mesma guarda de `calcularINSS` (entrada não inteira, não finita ou negativa → 0). Regressão em `tests/decimo.test.ts` |
 
 ## 4. Persistência hostil (save editado à mão)
 

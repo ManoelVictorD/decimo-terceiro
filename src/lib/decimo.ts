@@ -89,8 +89,21 @@ export function calcularINSS(baseCentavos: number): number {
   return Math.round(total);
 }
 
-/** IRRF sobre (bruto − INSS − dedução por dependente). Zero quando a base é isenta. */
+/** IRRF sobre (bruto − INSS − dedução por dependente). Zero quando a base é isenta.
+ * Total (mesma guarda de `calcularINSS`): entrada não inteira, não finita ou
+ * negativa devolve 0 em vez de propagar `Infinity`/`NaN` — a função nunca
+ * promete lançar, então nunca pode devolver lixo (auditoria 11/12, pass 3). */
 export function calcularIRRF(brutoCentavos: number, inssCentavos: number, dependentes: number): number {
+  if (
+    !Number.isInteger(brutoCentavos) ||
+    !Number.isInteger(inssCentavos) ||
+    !Number.isInteger(dependentes) ||
+    brutoCentavos < 0 ||
+    inssCentavos < 0 ||
+    dependentes < 0
+  ) {
+    return 0;
+  }
   const base = brutoCentavos - inssCentavos - dependentes * DEDUCAO_DEPENDENTE_CENTAVOS;
   if (base <= 0) return 0;
   for (const [teto, aliquota, deducao] of IRRF_FAIXAS) {

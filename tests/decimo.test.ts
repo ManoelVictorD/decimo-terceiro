@@ -47,6 +47,17 @@ describe('calcularIRRF — tabela mensal simplificada', () => {
     // base = 1.200.000 − 89.964 = 1.110.036 → 1.110.036×0,275 − 89.600 = 215.660
     expect(calcularIRRF(1_200_000, 89_964, 0)).toBe(215_660);
   });
+
+  it('é total: entrada inválida devolve 0 em vez de Infinity/NaN (auditoria 11/12, pass 3)', () => {
+    expect(calcularIRRF(Infinity, 0, 0)).toBe(0);
+    expect(calcularIRRF(NaN, 0, 0)).toBe(0);
+    expect(calcularIRRF(320_000, Infinity, 0)).toBe(0);
+    expect(calcularIRRF(320_000, 27_742, NaN)).toBe(0);
+    expect(calcularIRRF(320_000, 27_742, 1.5)).toBe(0);
+    expect(calcularIRRF(-1, 0, 0)).toBe(0);
+    expect(calcularIRRF(320_000, -1, 0)).toBe(0);
+    expect(calcularIRRF(320_000, 27_742, -1)).toBe(0);
+  });
 });
 
 describe('calcularDecimoTerceiro — regra da Lei 4.090/1962', () => {
