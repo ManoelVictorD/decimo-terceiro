@@ -32,12 +32,18 @@ workflows:
         - 'actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec'
         - 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02'
         - 'zizmorcore/zizmor-action@bd12b495c90993a4301c73398142281a61499af3'
+    '.github/workflows/fuzz.yml':
+        - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+        - 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020'
     '.github/workflows/pages.yml':
         - 'actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09'
         - 'actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020'
         - 'actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d'
         - 'actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9'
         - 'actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346'
+    '.github/workflows/pre-commit.yml':
+        - 'actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09'
+        - 'pre-commit/action@2c7b3805fd2a0fd8c1884dcaebf91fc102a13ecd'
     '.github/workflows/scorecard.yml':
         - 'actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09'
         - 'ossf/scorecard-action@05b42c624433fc40578a4040d5cf5e36ddca8cde'
@@ -67,6 +73,11 @@ dependencies:
     'actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb':
         ref: 'v5.0.1'
         commit: 'sha1-9255dc7a253b0ccc959486e2bca901246202afeb'
+        owner_id: 44036562
+        repo_id: 215566462
+    'actions/cache@v4':
+        ref: 'v4'
+        commit: 'sha1-0057852bfaa89a56745cba8c7296529d2fc39830'
         owner_id: 44036562
         repo_id: 215566462
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
@@ -162,6 +173,13 @@ dependencies:
         commit: 'sha1-05b42c624433fc40578a4040d5cf5e36ddca8cde'
         owner_id: 67707773
         repo_id: 421101922
+    'pre-commit/action@2c7b3805fd2a0fd8c1884dcaebf91fc102a13ecd':
+        ref: 'v3.0.1'
+        commit: 'sha1-2c7b3805fd2a0fd8c1884dcaebf91fc102a13ecd'
+        owner_id: 6943086
+        repo_id: 204199630
+        uses:
+            - 'actions/cache@v4'
     'trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71':
         ref: 'v3.100.1'
         commit: 'sha1-4ef51f69ca6347aaa76a5e64a87eac9c0c909f71'
@@ -179,3 +197,4 @@ dependencies:
         repo_id: 985558803
         uses:
             - 'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066'
+
