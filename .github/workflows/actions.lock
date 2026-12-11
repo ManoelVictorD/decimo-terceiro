@@ -98,7 +98,7 @@ dependencies:
         ref: 'v5.0.1'
         commit: 'sha1-bbc44d14a204704ccc493733616cd1e93a0321ec'
         owner_id: 44036562
-        repo_id: 199290460
+        repo_id: 476372928
     'actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346':
         ref: 'v5.0.1'
         commit: 'sha1-368f82528645a54fb793d4d04e342629a3f51346'
@@ -130,7 +130,7 @@ dependencies:
         ref: 'v0.2.6'
         commit: 'sha1-3fb12ec12f41e471780db15c232d5dd185dcb514'
         owner_id: 12783832
-        repo_id: 260210414
+        repo_id: 869952525
         uses:
             - 'actions/cache@9255dc7a253b0ccc959486e2bca901246202afeb'
             - 'actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8'
@@ -155,27 +155,27 @@ dependencies:
     'gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e':
         ref: 'v3.0.0'
         commit: 'sha1-e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e'
-        owner_id: 54333204
-        repo_id: 202656211
+        owner_id: 90395851
+        repo_id: 242854909
     'ossf/scorecard-action@05b42c624433fc40578a4040d5cf5e36ddca8cde':
         ref: 'v2.4.2'
         commit: 'sha1-05b42c624433fc40578a4040d5cf5e36ddca8cde'
-        owner_id: 74915876
-        repo_id: 311102414
+        owner_id: 67707773
+        repo_id: 421101922
     'trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71':
         ref: 'v3.100.1'
         commit: 'sha1-4ef51f69ca6347aaa76a5e64a87eac9c0c909f71'
-        owner_id: 104350380
-        repo_id: 405194116
+        owner_id: 79229934
+        repo_id: 77726177
     'zaproxy/action-baseline@de8ad967d3548d44ef623df22cf95c3b0baf8b25':
         ref: 'v0.15.0'
         commit: 'sha1-de8ad967d3548d44ef623df22cf95c3b0baf8b25'
-        owner_id: 15038530
-        repo_id: 227350128
+        owner_id: 6716868
+        repo_id: 245374268
     'zizmorcore/zizmor-action@bd12b495c90993a4301c73398142281a61499af3':
         ref: 'v0.9.0'
         commit: 'sha1-bd12b495c90993a4301c73398142281a61499af3'
-        owner_id: 175079125
-        repo_id: 1000905007
+        owner_id: 210636713
+        repo_id: 985558803
         uses:
             - 'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066'

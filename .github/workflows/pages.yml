@@ -25,6 +25,15 @@ jobs:
   build:
     name: Build
     runs-on: ubuntu-latest
+    # configure-pages com enablement: true CRIA o site quando ele não
+    # existe — e criar o site exige `pages: write` + `id-token: write`
+    # neste job (o token do workflow só tem `contents: read`). Sem essas
+    # permissões o passo falha com "Resource not accessible by
+    # integration" (foi o que derrubou o primeiro deploy).
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     steps:
       - name: Checkout
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
