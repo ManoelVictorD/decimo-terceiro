@@ -189,10 +189,7 @@ negação/degradação — nunca em valor aceito com dado inválido nem em crash
   valores de janeiro são do cenário e as perdas dos golpes são valores de
   jogo — tudo declarado no README e no rodapé do app. O jogo ensina o
   sinal do golpe, não o valor exato do imposto.
-- **Canary tokens (A49, P2):** sem canary URL plantada nesta versão — o
-  repositório é um jogo estático sem superfície de exfiltração; a detecção
-  é o monitoramento de uptime + alertas do GitHub. Reavaliar na próxima
-  auditoria mensal.
+- **Canary tokens (A49):** PLANTADA 11/12 — URL: https://canarytokens.com/terms/feedback/about/zax9r4hot0vksrl5vbs7vvl1g/submit.aspx, alerta para victorduarterabelo@gmail.com (tipo URL, nunca credencial).
 
 ## 8. Plano de resposta a incidente (baseline A26)
 

@@ -120,6 +120,7 @@ Ver [`SECURITY.md`](SECURITY.md) e [`THREAT-MODEL.md`](THREAT-MODEL.md). Resumo:
   console em Chromium headless jogando de verdade — ver `scripts/console-check.mjs`.
 - Teste adversário em [`docs/TESTE-ADVERSARIO.md`](docs/TESTE-ADVERSARIO.md) e plano de resposta
   a incidente em [`docs/INCIDENT-RESPONSE.md`](docs/INCIDENT-RESPONSE.md).
+- **Canary token (A49):** tripwire de detecção — https://canarytokens.com/terms/feedback/about/zax9r4hot0vksrl5vbs7vvl1g/submit.aspx — se alguém acessar essa URL, um alerta vai para o e-mail de monitoramento do mantenedor.
 
 ## Se você recebeu uma mensagem suspeita de verdade
 
