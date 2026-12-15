@@ -62,7 +62,14 @@ export function validarSave(dado: unknown): GameState | null {
   }
   if (typeof s.pontos !== 'number' || !Number.isInteger(s.pontos)) return null;
   if (!Array.isArray(s.deck) || s.deck.length !== 10 || s.deck.some((d) => typeof d !== 'string')) return null;
-  if (!Array.isArray(s.historico)) return null;
+  if (!Array.isArray(s.historico) || s.historico.length > 10) return null;
+  for (const item of s.historico) {
+    if (!isRecord(item)) return null;
+    if (typeof item.turno !== 'number' || !Number.isInteger(item.turno) || item.turno < 1 || item.turno > 10) return null;
+    if (typeof item.eventoId !== 'string' || item.eventoId.length === 0 || item.eventoId.length > 100) return null;
+    if (typeof item.correta !== 'boolean') return null;
+    if (typeof item.pontosEvento !== 'number' || !Number.isInteger(item.pontosEvento)) return null;
+  }
   if (typeof s.eventoResolvido !== 'boolean') return null;
   if (typeof s.segundaParcelaRecebida !== 'boolean') return null;
   if (!isInteiroPositivo(s.emprestimoAReceberCentavos)) return null;

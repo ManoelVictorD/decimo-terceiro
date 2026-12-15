@@ -93,3 +93,22 @@ describe('melhor placar', () => {
     expect(carregarMelhorPlacar()).toBeNull();
   });
 });
+
+describe('validarSave — itens do histórico (auditoria quíntupla 15/12)', () => {
+  it('rejeita historico com item null ou malformado sem quebrar', () => {
+    const base = criarJogo(CONFIG, 7);
+    expect(validarSave({ versao: 1, salvoEm: '', state: { ...base, historico: [null] } })).toBeNull();
+    expect(
+      validarSave({
+        versao: 1, salvoEm: '',
+        state: { ...base, historico: [{ turno: 99, eventoId: 'x', correta: true, pontosEvento: 1 }] },
+      }),
+    ).toBeNull();
+    expect(
+      validarSave({
+        versao: 1, salvoEm: '',
+        state: { ...base, historico: Array(11).fill({ turno: 1, eventoId: 'x', correta: true, pontosEvento: 1 }) },
+      }),
+    ).toBeNull();
+  });
+});
