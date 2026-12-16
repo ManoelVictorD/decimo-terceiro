@@ -26,3 +26,10 @@ body {
   background-color: #fffbeb;
   color: #1c1917;
 }
+
+/* Personalidade onda 3 (16/12/2026): envelope do décimo — direção própria, fora do esqueleto repetido. */
+body{background-image:radial-gradient(#854d0e22 1.2px,transparent 1.3px);background-size:20px 20px}
+h1,h2{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.02em}
+section,article,.card,.cartao{border-radius:12px}
+button,.botao{border-radius:12px}
+header{border-bottom:4px solid #854d0e}
