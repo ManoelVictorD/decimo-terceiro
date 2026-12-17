@@ -94,6 +94,19 @@ export function carregarJogo(): GameState | null {
   }
 }
 
+/** Há um save gravado mas inválido (corrompido/versão antiga)? A UI usa
+ * isto para mostrar o estado de erro com recuperação em vez de fingir
+ * que nunca houve jogo salvo. */
+export function saveCorrompido(): boolean {
+  try {
+    const raw = window.localStorage.getItem(CHAVE_JOGO);
+    if (!raw) return false;
+    return carregarJogo() === null;
+  } catch {
+    return true;
+  }
+}
+
 export function salvarJogo(state: GameState): void {
   try {
     const save: SaveJogo = { versao: 1, salvoEm: new Date().toISOString(), state };

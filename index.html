@@ -21,10 +21,21 @@
       content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
     />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/carregando.css" />
     <title>Décimo-Terceiro — o 13º caiu, os golpes chegaram junto</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="estado-carregando" data-estado="carregando" role="status" aria-busy="true" aria-label="Carregando o Décimo-Terceiro">
+        <div class="faixa"><p>Jogo · dezembro · em pt-BR</p><h1>Décimo-Terceiro</h1></div>
+        <div class="cartao">
+          <p class="status">Carregando o seu dezembro…</p>
+          <div class="linha" aria-hidden="true"></div>
+          <div class="linha media" aria-hidden="true"></div>
+          <div class="linha curta" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
     <noscript>
       <p style="font-family: sans-serif; padding: 2rem; text-align: center">
         O Décimo-Terceiro precisa de JavaScript para funcionar — todos os seus dados ficam no seu

@@ -1,0 +1,22 @@
+/* Estado carregando (A95): skeleton na identidade do jogo — floresta,
+   creme e dourado de dezembro — exibido enquanto o bundle não monta a UI.
+   Arquivo próprio em public/ porque o CSP (style-src 'self') veda estilo
+   inline e o CSS do bundle ainda não chegou neste instante. */
+.estado-carregando { min-height: 100vh; background: #fffbeb; color: #0b2e18;
+  font-family: Georgia, "Times New Roman", serif; padding: 0 1rem 3rem; }
+.estado-carregando .faixa { margin: 0 -1rem; background: #14532d; color: #fffbeb;
+  border-bottom: 4px solid #b45309; padding: 1.5rem 1rem; }
+.estado-carregando .faixa p { margin: 0 auto; max-width: 64rem; font-size: .75rem;
+  font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #fef3c7; }
+.estado-carregando .faixa h1 { margin: .25rem auto 0; max-width: 64rem; font-size: 2.5rem; }
+.estado-carregando .cartao { max-width: 64rem; margin: 1.5rem auto 0; background: #fff;
+  border: 1px solid rgb(20 83 45 / .2); border-radius: 1rem; padding: 1.25rem;
+  box-shadow: 0 1px 2px rgb(11 46 24 / .08); }
+.estado-carregando .status { font-family: system-ui, sans-serif; font-weight: 700; color: #14532d; }
+.estado-carregando .linha { height: 1rem; border-radius: .5rem; margin-top: 1rem;
+  background: linear-gradient(90deg, #dcfce7 25%, #fef3c7 50%, #dcfce7 75%);
+  background-size: 200% 100%; animation: brilho-dezembro 1.4s ease-in-out infinite; }
+.estado-carregando .linha.curta { width: 55%; }
+.estado-carregando .linha.media { width: 78%; }
+@keyframes brilho-dezembro { from { background-position: 120% 0; } to { background-position: -80% 0; } }
+@media (prefers-reduced-motion: reduce) { .estado-carregando .linha { animation: none; } }

@@ -25,6 +25,7 @@ import {
   carregarMelhorPlacar,
   salvarJogo,
   salvarMelhorPlacar,
+  saveCorrompido,
 } from './lib/storage';
 
 type Aba = 'jogar' | 'como-jogar' | 'golpes' | 'finais';
@@ -66,6 +67,7 @@ export default function App() {
   const [dependentes, setDependentes] = useState(0);
   const [alocacao, setAlocacao] = useState<Buckets>({ ...BUCKETS_ZERADOS });
   const [erroAvanco, setErroAvanco] = useState<string | null>(null);
+  const [corrompido, setCorrompido] = useState<boolean>(() => saveCorrompido());
 
   useEffect(() => {
     if (jogo) salvarJogo(jogo);
@@ -158,7 +160,7 @@ export default function App() {
             </p>
           )}
         </div>
-        <nav className="mx-auto flex max-w-5xl flex-wrap gap-1 px-4 pb-3" aria-label="Seções do jogo">
+        <nav className="mx-auto flex max-w-5xl flex-wrap gap-1 px-4 pb-3" role="tablist" aria-label="Seções do jogo">
           {ABAS.map(({ id, rotulo }) => (
             <button
               key={id}
@@ -177,6 +179,22 @@ export default function App() {
       </header>
 
       <main className="mx-auto max-w-5xl px-4 py-6">
+        {corrompido && !jogo && (
+          <div data-estado="erro" role="alert" className="mb-5 rounded-2xl border border-red-300 bg-red-50 p-5">
+            <h2 className="font-display text-xl font-bold text-red-900">O jogo salvo neste aparelho estava corrompido</h2>
+            <p className="mt-1 text-sm leading-relaxed text-red-900">
+              Não foi possível recuperar o dezembro anterior — os dados gravados não passaram na validação.
+              Nada foi enviado para lugar nenhum. Apague o save corrompido e monte um dezembro novo.
+            </p>
+            <button
+              type="button"
+              onClick={() => { apagarJogo(); setCorrompido(false); setSalvoExiste(false); }}
+              className="mt-3 rounded-xl bg-red-800 px-4 py-2 text-sm font-bold text-white hover:bg-red-700"
+            >
+              Apagar save corrompido e começar do zero
+            </button>
+          </div>
+        )}
         {aba === 'jogar' && (
           <section aria-label="Jogo">
             {!jogo && (
@@ -375,9 +393,13 @@ function Setup(props: {
           Primeiro, o seu 13º: informe o salário e os meses trabalhados em 2026. O jogo calcula as duas parcelas
           como manda a lei — e o saldo inicial de dezembro é o salário do mês + a 1ª parcela (a 2ª cai no dia 20).
         </p>
-        {salvoExiste && (
+        {salvoExiste ? (
           <p className="mt-3 rounded-lg bg-floresta-100 px-3 py-2 text-sm text-floresta-950">
             Você tem um jogo salvo neste aparelho — ele continua de onde parou. Começar um novo apaga o salvo.
+          </p>
+        ) : (
+          <p data-estado="vazio" className="mt-3 rounded-lg border border-dashed border-floresta-900/30 bg-creme-50 px-3 py-2 text-sm text-stone-700">
+            Nenhum jogo salvo neste aparelho ainda. Monte o seu dezembro abaixo e toque em “Começar dezembro” — o progresso fica guardado só aqui.
           </p>
         )}
         <div className="mt-4 space-y-4">

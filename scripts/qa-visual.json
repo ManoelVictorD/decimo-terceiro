@@ -1,0 +1,38 @@
+{
+  "dir": "dist",
+  "base": "/decimo-terceiro/",
+  "toolsDir": ".",
+  "entry": "index.html",
+  "keyText": "Monte o seu dezembro",
+  "baseline": "tests/visual/baseline-1440.png",
+  "maxDiffRatio": 0.045,
+  "axeMaxGraves": 0,
+  "overflowMaxPx": 1,
+  "settleMs": 700,
+  "estados": {
+    "carregando": {
+      "delay": "**/assets/*.js"
+    },
+    "vazio": {
+      "steps": [],
+      "assertText": "Nenhum jogo salvo neste aparelho ainda"
+    },
+    "erro": {
+      "steps": [
+        {
+          "evaluate": "() => { localStorage.setItem('decimo-terceiro:jogo:v1', '{corrompido'); location.reload(); }"
+        },
+        {
+          "waitMs": 900
+        }
+      ],
+      "assertText": "O jogo salvo neste aparelho estava corrompido",
+      "recoverySteps": [
+        {
+          "clickText": "Apagar save corrompido e começar do zero"
+        }
+      ],
+      "assertAfterText": "Nenhum jogo salvo neste aparelho ainda"
+    }
+  }
+}
