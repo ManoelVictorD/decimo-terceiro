@@ -2,7 +2,7 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta
       name="description"
       content="Décimo-Terceiro — jogo/simulador em pt-BR: o 13º cai na conta e os golpes chegam junto. Decida para onde vai cada real em dezembro enquanto eventos de golpe surgem, e aprenda o sinal de cada golpe em linguagem simples. Grátis, local, sem conta."
@@ -23,11 +23,26 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/carregando.css" />
     <title>Décimo-Terceiro — o 13º caiu, os golpes chegaram junto</title>
-  </head>
+  <style data-elevacao-a11y>
+:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+.skip-link{position:absolute;left:-9999px;top:0;padding:.6rem 1rem;background:#111827;color:#fff;z-index:9999}
+.skip-link:focus{left:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+img,video,canvas,svg{max-width:100%}
+@media (max-width:640px){table{display:block;overflow-x:auto}}
+</style>
+<meta property="og:title" content="Décimo-Terceiro">
+<meta property="og:description" content="Decimo-Terceiro — jogo/simulador em pt-BR: o 13º cai na conta e os golpes chegam junto. Decida para onde vai cada real em dezembro (dívidas, contas de janeiro, presentes com teto, ">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+</head>
   <body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
     <div id="root">
       <div class="estado-carregando" data-estado="carregando" role="status" aria-busy="true" aria-label="Carregando o Décimo-Terceiro">
-        <div class="faixa"><p>Jogo · dezembro · em pt-BR</p><h1>Décimo-Terceiro</h1></div>
+        <div class="faixa"><p>Jogo · dezembro · em pt-BR</p><h1 id="conteudo">Décimo-Terceiro</h1></div>
         <div class="cartao">
           <p class="status">Carregando o seu dezembro…</p>
           <div class="linha" aria-hidden="true"></div>
@@ -43,5 +58,6 @@
       </p>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <div class="sr-only" aria-live="polite" id="avisos"></div>
+</body>
 </html>
