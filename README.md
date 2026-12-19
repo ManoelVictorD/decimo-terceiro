@@ -6,6 +6,10 @@
 > falso de IPVA) e cada decisão de golpe vem com a explicação do sinal em linguagem simples.
 > 100% local, offline, sem conta. [Jogar no GitHub Pages](https://manoelvictord.github.io/decimo-terceiro/)
 
+## Captura de tela
+
+![Captura de tela da interface do projeto](tests/visual/baseline-1440.png)
+
 ## A dor
 
 Dezembro é o mês em que o dinheiro entra e some: o 13º chega, as dívidas, os presentes e as festas
