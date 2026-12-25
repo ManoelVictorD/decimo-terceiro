@@ -54,7 +54,7 @@ describe('App — fluxo principal', () => {
     const user = userEvent.setup();
     render(<App />);
     await user.click(screen.getByRole('tab', { name: 'Golpes' }));
-    expect(screen.getByText('Os 8 golpes do jogo — e os sinais de cada um')).toBeInTheDocument();
+    expect(screen.getByText('Os 8 golpes do jogo, e os sinais de cada um')).toBeInTheDocument();
     expect(screen.getByText('Antecipe seu 13º agora')).toBeInTheDocument();
     expect(screen.getByText('Boleto do IPVA chegou no WhatsApp')).toBeInTheDocument();
   });

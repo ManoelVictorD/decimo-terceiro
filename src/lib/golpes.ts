@@ -57,7 +57,7 @@ export const EVENTOS: EventoJogo[] = [
     id: 'falso-decimo',
     tipo: 'golpe',
     titulo: 'Antecipe seu 13º agora',
-    canal: 'WhatsApp — número desconhecido',
+    canal: 'WhatsApp, número desconhecido',
     mensagem:
       'Olá! Somos do setor de benefícios. Seu 13º salário já está liberado para antecipação. Clique no link e confirme seus dados para receber ainda hoje, sem taxa. Oferta válida só até meia-noite!',
     opcoes: [
@@ -70,7 +70,7 @@ export const EVENTOS: EventoJogo[] = [
         feedback:
           'Certo! O 13º não precisa de link nenhum para cair na conta: ele vem na folha de pagamento, na data da lei. Quem pede para você "confirmar dados" por link quer roubar a sua conta.',
         sinais: [
-          'O 13º cai direto na sua conta, pela empresa — ninguém precisa te mandar link para liberar.',
+          'O 13º cai direto na sua conta, pela empresa, ninguém precisa te mandar link para liberar.',
           'Pressa ("só até meia-noite") é o truque clássico: é para você clicar sem pensar.',
           'Número desconhecido no WhatsApp se passando por "setor de benefícios" não existe.',
           'Pedir para confirmar dados por link é pedir a chave da sua conta.',
@@ -83,9 +83,9 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: -PERDA_FALSO_DECIMO_CENTAVOS,
         pontos: -100,
         feedback:
-          'Era golpe. O link era uma página falsa igual à do banco — e os dados que você digitou foram usados para esvaziar parte da sua conta. Perda de R$ 450,00.',
+          'Era golpe. O link era uma página falsa igual à do banco, e os dados que você digitou foram usados para esvaziar parte da sua conta. Perda de R$ 450,00.',
         sinais: [
-          'O 13º cai direto na sua conta, pela empresa — ninguém precisa te mandar link para liberar.',
+          'O 13º cai direto na sua conta, pela empresa, ninguém precisa te mandar link para liberar.',
           'Pressa ("só até meia-noite") é o truque clássico: é para você clicar sem pensar.',
         ],
       },
@@ -96,9 +96,9 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: -PERDA_FALSO_DECIMO_CENTAVOS,
         pontos: -100,
         feedback:
-          'Responder já confirma que o número é de uma pessoa real — e o golpista insiste até você clicar. Era golpe: a conversa era a isca. Perda de R$ 450,00.',
+          'Responder já confirma que o número é de uma pessoa real, e o golpista insiste até você clicar. Era golpe: a conversa era a isca. Perda de R$ 450,00.',
         sinais: [
-          'Responder a golpe confirma que seu número existe — e a insistência vem depois.',
+          'Responder a golpe confirma que seu número existe, e a insistência vem depois.',
           'O 13º não precisa de link nem de conversa para cair na conta.',
         ],
       },
@@ -108,7 +108,7 @@ export const EVENTOS: EventoJogo[] = [
     id: 'falsa-central',
     tipo: 'golpe',
     titulo: 'Ligação da "central do banco"',
-    canal: 'Ligação — número parecido com o do banco',
+    canal: 'Ligação, número parecido com o do banco',
     mensagem:
       '"Aqui é da central de segurança do seu banco. Identificamos uma compra suspeita de R$ 1.899,00 no seu cartão. Para cancelar, preciso que você confirme a senha do aplicativo e o código que chegou por SMS."',
     opcoes: [
@@ -119,12 +119,12 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: 0,
         pontos: 100,
         feedback:
-          'Certo! Banco de verdade nunca pede senha nem código por telefone. Se houver mesmo uma compra suspeita, é você quem liga para o número oficial — nunca o contrário.',
+          'Certo! Banco de verdade nunca pede senha nem código por telefone. Se houver mesmo uma compra suspeita, é você quem liga para o número oficial, nunca o contrário.',
         sinais: [
           'Banco nunca pede senha do aplicativo nem código por telefone. Nunca.',
           'O número parecer com o do banco não prova nada: dá para falsificar o número que aparece na tela.',
           'O medo ("compra suspeita") é para você obedecer sem pensar.',
-          'A checagem certa é sempre você ligar para o número oficial — o do verso do cartão.',
+          'A checagem certa é sempre você ligar para o número oficial, o do verso do cartão.',
         ],
       },
       {
@@ -147,7 +147,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: 0,
         pontos: 25,
         feedback:
-          'Você não caiu — mas quase. Conferir no aplicativo é o caminho certo, e desligar também. Só faltou ligar para o número oficial para confirmar se havia mesmo algo errado. Nenhuma perda, mas o susto ficou.',
+          'Você não caiu, mas quase. Conferir no aplicativo é o caminho certo, e desligar também. Só faltou ligar para o número oficial para confirmar se havia mesmo algo errado. Nenhuma perda, mas o susto ficou.',
         sinais: [
           'Banco nunca pede senha nem código por telefone.',
           'A checagem certa é ligar para o número oficial do banco, o do verso do cartão.',
@@ -159,9 +159,9 @@ export const EVENTOS: EventoJogo[] = [
     id: 'loja-falsa',
     tipo: 'golpe',
     titulo: 'Celular pela metade do preço',
-    canal: 'Anúncio em rede social — loja "Ofertas de Natal"',
+    canal: 'Anúncio em rede social, loja "Ofertas de Natal"',
     mensagem:
-      'SMARTPHONE TOP DE LINHA — de R$ 3.999 por R$ 1.499, só hoje! Frete grátis para todo o Brasil. Pagamento só por Pix antecipado. Estoque limitado — corra que acaba! Centenas de avaliações 5 estrelas.',
+      'SMARTPHONE TOP DE LINHA, de R$ 3.999 por R$ 1.499, só hoje! Frete grátis para todo o Brasil. Pagamento só por Pix antecipado. Estoque limitado, corra que acaba! Centenas de avaliações 5 estrelas.',
     opcoes: [
       {
         id: 'verificar',
@@ -175,7 +175,7 @@ export const EVENTOS: EventoJogo[] = [
           'Preço muito abaixo do normal é isca: ninguém vende com prejuízo.',
           'Só aceitar Pix antecipado tira de você qualquer proteção: depois de enviado, não tem como voltar.',
           '"Só hoje" e "estoque limitado" são pressa fabricada para você não pesquisar.',
-          'Avaliação dentro do anúncio não vale nada — é o golpista que escreve.',
+          'Avaliação dentro do anúncio não vale nada, é o golpista que escreve.',
         ],
       },
       {
@@ -198,7 +198,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: -PERDA_LOJA_FALSA_CENTAVOS,
         pontos: -100,
         feedback:
-          'A loja "aceitou" o cartão — mas o link de pagamento era falso e clonou o seu cartão. Loja falsa não fica verdadeira porque aceita cartão. Perda de R$ 350,00.',
+          'A loja "aceitou" o cartão, mas o link de pagamento era falso e clonou o seu cartão. Loja falsa não fica verdadeira porque aceita cartão. Perda de R$ 350,00.',
         sinais: [
           'Cartão não protege contra loja que não existe: o problema é o vendedor, não o jeito de pagar.',
           'Preço muito abaixo do normal continua sendo isca.',
@@ -210,9 +210,9 @@ export const EVENTOS: EventoJogo[] = [
     id: 'boleto-ipva',
     tipo: 'golpe',
     titulo: 'Boleto do IPVA chegou no WhatsApp',
-    canal: 'WhatsApp — "Detran"',
+    canal: 'WhatsApp, "Detran"',
     mensagem:
-      'Seu IPVA 2027 já está disponível. Evite multa e juros: pague agora com 10% de desconto pelo boleto em anexo ou pelo QR Code Pix. O prazo vence hoje. Detran — Departamento de Trânsito.',
+      'Seu IPVA 2027 já está disponível. Evite multa e juros: pague agora com 10% de desconto pelo boleto em anexo ou pelo QR Code Pix. O prazo vence hoje. Detran, Departamento de Trânsito.',
     opcoes: [
       {
         id: 'canal-oficial',
@@ -221,11 +221,11 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: 0,
         pontos: 100,
         feedback:
-          'Certo! Boleto de imposto nunca chega por WhatsApp. O certo é você entrar no site ou no aplicativo oficial do Detran e gerar o boleto lá — e conferir se o beneficiário é o órgão, não uma pessoa.',
+          'Certo! Boleto de imposto nunca chega por WhatsApp. O certo é você entrar no site ou no aplicativo oficial do Detran e gerar o boleto lá, e conferir se o beneficiário é o órgão, não uma pessoa.',
         sinais: [
           'Detran não manda boleto por WhatsApp, SMS ou e-mail.',
           'Desconto e "prazo vence hoje" são pressa para você pagar sem conferir.',
-          'No boleto falso, o dinheiro vai para uma pessoa — no verdadeiro, vai para o órgão.',
+          'No boleto falso, o dinheiro vai para uma pessoa, no verdadeiro, vai para o órgão.',
           'A regra de ouro: o boleto você gera, ninguém te entrega pronto.',
         ],
       },
@@ -236,7 +236,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: -PERDA_BOLETO_IPVA_CENTAVOS,
         pontos: -100,
         feedback:
-          'Era boleto falso. O dinheiro foi para a conta do golpista — e o IPVA de verdade continua em aberto, com multa e juros. Perda de R$ 780,00.',
+          'Era boleto falso. O dinheiro foi para a conta do golpista, e o IPVA de verdade continua em aberto, com multa e juros. Perda de R$ 780,00.',
         sinais: [
           'Detran não manda boleto por WhatsApp.',
           'No boleto falso, o beneficiário é uma pessoa, não o órgão.',
@@ -249,9 +249,9 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: 0,
         pontos: 25,
         feedback:
-          'Você conferiu e viu que o beneficiário era uma pessoa física — e não pagou. Foi por pouco: o certo é nem abrir boleto que chega por WhatsApp, e gerar o seu no canal oficial. Nenhuma perda.',
+          'Você conferiu e viu que o beneficiário era uma pessoa física, e não pagou. Foi por pouco: o certo é nem abrir boleto que chega por WhatsApp, e gerar o seu no canal oficial. Nenhuma perda.',
         sinais: [
-          'Conferir o beneficiário ajuda — mas o certo é gerar o boleto no canal oficial.',
+          'Conferir o beneficiário ajuda, mas o certo é gerar o boleto no canal oficial.',
           'Detran não manda boleto por WhatsApp.',
         ],
       },
@@ -261,7 +261,7 @@ export const EVENTOS: EventoJogo[] = [
     id: 'pix-reembolso',
     tipo: 'golpe',
     titulo: 'Reembolso de R$ 297,40 liberado',
-    canal: 'SMS — remetente "BANCO"',
+    canal: 'SMS, remetente "BANCO"',
     mensagem:
       'BANCO: identificamos uma cobrança indevida de R$ 297,40 na sua conta. Seu reembolso já está liberado. Acesse o link para confirmar a chave Pix e receber em até 10 minutos.',
     opcoes: [
@@ -272,11 +272,11 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: 0,
         pontos: 100,
         feedback:
-          'Certo! Reembolso de verdade aparece no extrato do aplicativo — e nunca precisa de link. Você conferiu: não havia cobrança nenhuma. O SMS era isca.',
+          'Certo! Reembolso de verdade aparece no extrato do aplicativo, e nunca precisa de link. Você conferiu: não havia cobrança nenhuma. O SMS era isca.',
         sinais: [
           'Banco não avisa reembolso por SMS com link.',
           'O remetente parecer "BANCO" não prova nada: o nome do remetente pode ser falsificado.',
-          'Valor exato com centavos ("R$ 297,40") é detalhe de mentira bem feita — parece real de propósito.',
+          'Valor exato com centavos ("R$ 297,40") é detalhe de mentira bem feita, parece real de propósito.',
           'A checagem é sempre no aplicativo oficial, digitado por você.',
         ],
       },
@@ -287,7 +287,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: -PERDA_PIX_REEMBOLSO_CENTAVOS,
         pontos: -100,
         feedback:
-          'Era golpe. O link pedia a senha do aplicativo "para confirmar" — e a confirmação era uma transferência para o golpista. Perda de R$ 300,00.',
+          'Era golpe. O link pedia a senha do aplicativo "para confirmar", e a confirmação era uma transferência para o golpista. Perda de R$ 300,00.',
         sinais: [
           'Banco não avisa reembolso por SMS com link.',
           'Nenhum reembolso pede senha para acontecer.',
@@ -300,10 +300,10 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: -PERDA_PIX_REEMBOLSO_CENTAVOS,
         pontos: -100,
         feedback:
-          'O número era do golpista — ele confirmou o "reembolso" e te guiou até digitar a senha no aplicativo falso. Era golpe. Perda de R$ 300,00.',
+          'O número era do golpista, ele confirmou o "reembolso" e te guiou até digitar a senha no aplicativo falso. Era golpe. Perda de R$ 300,00.',
         sinais: [
           'Ligar para o número que te mandou o golpe é pedir confirmação ao próprio golpista.',
-          'O número certo é o oficial — o do verso do cartão ou do site do banco.',
+          'O número certo é o oficial, o do verso do cartão ou do site do banco.',
         ],
       },
     ],
@@ -312,7 +312,7 @@ export const EVENTOS: EventoJogo[] = [
     id: 'falso-sorteio',
     tipo: 'golpe',
     titulo: 'Você ganhou um sorteio de Natal!',
-    canal: 'Instagram — perfil com o nome de uma marca famosa',
+    canal: 'Instagram, perfil com o nome de uma marca famosa',
     mensagem:
       'PARABÉNS! Você foi sorteado no Sorteio de Natal e ganhou um vale-compras de R$ 1.000,00. Para resgatar, pague só a taxa de envio de R$ 49,90 pelo link e envie o comprovante no direct. Vagas limitadas!',
     opcoes: [
@@ -323,10 +323,10 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: 0,
         pontos: 100,
         feedback:
-          'Certo! Prêmio que pede pagamento para ser entregue não é prêmio — é a taxa que é o golpe. E sorteio de verdade não avisa ganhador por direct de perfil que você nunca seguiu.',
+          'Certo! Prêmio que pede pagamento para ser entregue não é prêmio, é a taxa que é o golpe. E sorteio de verdade não avisa ganhador por direct de perfil que você nunca seguiu.',
         sinais: [
           'Prêmio de verdade não cobra taxa, frete ou "custo de envio" para entregar.',
-          'Você não participou de sorteio nenhum — ninguém ganha um sorteio em que não se inscreveu.',
+          'Você não participou de sorteio nenhum, ninguém ganha um sorteio em que não se inscreveu.',
           'Perfil com nome de marca famosa e poucos seguidores é cópia: o perfil real tem selo e histórico.',
         ],
       },
@@ -337,7 +337,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: -PERDA_SORTEIO_CENTAVOS,
         pontos: -100,
         feedback:
-          'Era golpe. Depois da "taxa" vieram mais duas taxas — e o vale-compras nunca existiu. Perda de R$ 150,00.',
+          'Era golpe. Depois da "taxa" vieram mais duas taxas, e o vale-compras nunca existiu. Perda de R$ 150,00.',
         sinais: [
           'Prêmio de verdade não cobra taxa para entregar.',
           'Ninguém ganha sorteio em que não se inscreveu.',
@@ -350,7 +350,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: -PERDA_SORTEIO_CENTAVOS,
         pontos: -100,
         feedback:
-          'Compartilhar espalhou o golpe para os seus amigos — e o link de "resgate" te levou a pagar a taxa. Era golpe. Perda de R$ 150,00.',
+          'Compartilhar espalhou o golpe para os seus amigos, e o link de "resgate" te levou a pagar a taxa. Era golpe. Perda de R$ 150,00.',
         sinais: [
           'Compartilhar antes de checar espalha o golpe.',
           'Prêmio que pede pagamento não é prêmio.',
@@ -362,7 +362,7 @@ export const EVENTOS: EventoJogo[] = [
     id: 'falso-auxilio',
     tipo: 'golpe',
     titulo: 'Auxílio de Natal do governo liberado',
-    canal: 'E-mail — "gov.br — Auxílio Natalino"',
+    canal: 'E-mail, "gov.br, Auxílio Natalino"',
     mensagem:
       'Prezado cidadão, o Auxílio Natalino de R$ 600,00 foi liberado para o seu CPF. Para receber, atualize seu cadastro no link abaixo e informe seus dados bancários. O prazo termina hoje. Governo Federal.',
     opcoes: [
@@ -373,7 +373,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: 0,
         pontos: 100,
         feedback:
-          'Certo! Benefício do governo se consulta no aplicativo oficial ou no site gov.br digitado por você — nunca por link de e-mail. E governo não pede dado bancário por e-mail.',
+          'Certo! Benefício do governo se consulta no aplicativo oficial ou no site gov.br digitado por você, nunca por link de e-mail. E governo não pede dado bancário por e-mail.',
         sinais: [
           'Governo não pede dado bancário por e-mail nem por link.',
           'O remetente pode dizer "gov.br" e não ser: o que vale é o endereço de verdade do remetente.',
@@ -401,7 +401,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: 0,
         pontos: 25,
         feedback:
-          'Você não clicou — mas encaminhar espalhou o golpe para a família. O certo é apagar e avisar: "é golpe, não cliquem". Nenhuma perda de dinheiro, mas o golpe andou.',
+          'Você não clicou, mas encaminhar espalhou o golpe para a família. O certo é apagar e avisar: "é golpe, não cliquem". Nenhuma perda de dinheiro, mas o golpe andou.',
         sinais: [
           'Encaminhar golpe para "perguntar" espalha o golpe.',
           'Benefício do governo se consulta no aplicativo oficial.',
@@ -413,7 +413,7 @@ export const EVENTOS: EventoJogo[] = [
     id: 'email-receita',
     tipo: 'golpe',
     titulo: 'Pendência na Receita Federal',
-    canal: 'E-mail — "Receita Federal — Malha Fina"',
+    canal: 'E-mail, "Receita Federal, Malha Fina"',
     mensagem:
       'Identificamos uma pendência no seu CPF que pode gerar multa de R$ 1.240,00. Regularize agora: baixe o documento em anexo ou clique no link para gerar a guia de pagamento com desconto. Receita Federal do Brasil.',
     opcoes: [
@@ -424,7 +424,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: 0,
         pontos: 100,
         feedback:
-          'Certo! A Receita não cobra pendência por e-mail com anexo nem com link de guia. Pendência de verdade aparece no e-CAC — o portal oficial, aberto por você.',
+          'Certo! A Receita não cobra pendência por e-mail com anexo nem com link de guia. Pendência de verdade aparece no e-CAC, o portal oficial, aberto por você.',
         sinais: [
           'Receita Federal não envia boleto, guia ou documento por e-mail.',
           'Anexo de e-mail de "Receita" é o jeito clássico de instalar programa malicioso.',
@@ -439,7 +439,7 @@ export const EVENTOS: EventoJogo[] = [
         dinheiroCentavos: -PERDA_EMAIL_RECEITA_CENTAVOS,
         pontos: -100,
         feedback:
-          'Era golpe. O anexo instalou um programa que roubou as senhas salvas no computador — e o prejuízo veio na conta. Perda de R$ 500,00.',
+          'Era golpe. O anexo instalou um programa que roubou as senhas salvas no computador, e o prejuízo veio na conta. Perda de R$ 500,00.',
         sinais: [
           'Receita não envia documento por e-mail.',
           'Anexo de remetente desconhecido nunca se abre.',
@@ -466,7 +466,7 @@ export const EVENTOS: EventoJogo[] = [
     titulo: 'Oferta na loja de sempre',
     canal: 'Aplicativo da loja onde você já comprou',
     mensagem:
-      'A loja onde você compra há anos está com 20% de desconto nos presentes — e o preço final fica dentro do teto que você planejou. O pagamento é no cartão, no aplicativo oficial, com entrega rastreada. Comprar agora ou esperar?',
+      'A loja onde você compra há anos está com 20% de desconto nos presentes, e o preço final fica dentro do teto que você planejou. O pagamento é no cartão, no aplicativo oficial, com entrega rastreada. Comprar agora ou esperar?',
     opcoes: [
       {
         id: 'comprar-presentes',
@@ -480,12 +480,12 @@ export const EVENTOS: EventoJogo[] = [
       },
       {
         id: 'esperar-presentes',
-        texto: 'Esperar — pode aparecer algo mais barato',
+        texto: 'Esperar, pode aparecer algo mais barato',
         correta: false,
         dinheiroCentavos: 0,
         pontos: 0,
         feedback:
-          'Esperar também é válido — mas sem presente garantido, o risco é deixar para a última hora e pagar mais caro (ou cair numa loja falsa na pressa). Nenhum custo agora.',
+          'Esperar também é válido, mas sem presente garantido, o risco é deixar para a última hora e pagar mais caro (ou cair numa loja falsa na pressa). Nenhum custo agora.',
       },
     ],
   },
@@ -508,12 +508,12 @@ export const EVENTOS: EventoJogo[] = [
       },
       {
         id: 'negar',
-        texto: 'Não emprestar — o dinheiro está contado',
+        texto: 'Não emprestar, o dinheiro está contado',
         correta: false,
         dinheiroCentavos: 0,
         pontos: 0,
         feedback:
-          'Também é uma escolha válida: dinheiro contado não se empresta. Só não confunda amigo de verdade com golpe: aqui não havia sinal nenhum de golpe — era uma pessoa conhecida, com histórico.',
+          'Também é uma escolha válida: dinheiro contado não se empresta. Só não confunda amigo de verdade com golpe: aqui não havia sinal nenhum de golpe, era uma pessoa conhecida, com histórico.',
       },
     ],
   },

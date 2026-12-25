@@ -117,21 +117,21 @@ export const FINAIS: Array<{ id: string; titulo: string; descricao: string; como
     id: 'dezembro-blindado',
     titulo: 'Dezembro blindado',
     descricao:
-      'Você não caiu em nenhum golpe, quitou as dívidas e janeiro está 100% coberto. O 13º trabalhou para você — e não para o golpista.',
+      'Você não caiu em nenhum golpe, quitou as dívidas e janeiro está 100% coberto. O 13º trabalhou para você, e não para o golpista.',
     comoChegar: 'Não cair em nenhum golpe, quitar as dívidas e cobrir 100% das contas de janeiro.',
   },
   {
     id: 'janeiro-garantido',
     titulo: 'Janeiro garantido',
     descricao:
-      'Janeiro está coberto: IPVA, IPTU e material escolar já têm dinheiro guardado. Faltou pouco para o blindado — revise onde o dinheiro escapou.',
+      'Janeiro está coberto: IPVA, IPTU e material escolar já têm dinheiro guardado. Faltou pouco para o blindado, revise onde o dinheiro escapou.',
     comoChegar: 'Cobrir 100% das contas de janeiro.',
   },
   {
     id: 'no-sufoco',
     titulo: 'No sufoco, mas de pé',
     descricao:
-      'Janeiro está pela metade: parte das contas tem dinheiro, parte não. Vai dar para negociar — mas o começo do ano vai ser apertado.',
+      'Janeiro está pela metade: parte das contas tem dinheiro, parte não. Vai dar para negociar, mas o começo do ano vai ser apertado.',
     comoChegar: 'Cobrir de 50% a 99% das contas de janeiro.',
   },
   {
@@ -145,7 +145,7 @@ export const FINAIS: Array<{ id: string; titulo: string; descricao: string; como
     id: 'janeiro-no-vermelho',
     titulo: 'Janeiro no vermelho',
     descricao:
-      'Menos da metade de janeiro está coberta. IPVA, IPTU e material escolar chegam sem reserva — e o ano começa com dívida nova.',
+      'Menos da metade de janeiro está coberta. IPVA, IPTU e material escolar chegam sem reserva, e o ano começa com dívida nova.',
     comoChegar: 'Cobrir menos de 50% das contas de janeiro.',
   },
 ];

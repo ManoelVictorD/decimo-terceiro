@@ -151,7 +151,7 @@ export default function App() {
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-dourado-100">Jogo · dezembro · em pt-BR</p>
           <h1 className="mt-1 font-display text-4xl font-bold sm:text-5xl">Décimo-Terceiro</h1>
           <p className="mt-2 max-w-2xl text-base text-floresta-100">
-            O 13º caiu na conta e os golpes chegaram junto. Decida para onde vai cada real — e não deixe o
+            O 13º caiu na conta e os golpes chegaram junto. Decida para onde vai cada real, e não deixe o
             golpe levar o seu dezembro.
           </p>
           {melhorExibido !== null && (
@@ -183,7 +183,7 @@ export default function App() {
           <div data-estado="erro" role="alert" className="mb-5 rounded-2xl border border-red-300 bg-red-50 p-5">
             <h2 className="font-display text-xl font-bold text-red-900">O jogo salvo neste aparelho estava corrompido</h2>
             <p className="mt-1 text-sm leading-relaxed text-red-900">
-              Não foi possível recuperar o dezembro anterior — os dados gravados não passaram na validação.
+              Não foi possível recuperar o dezembro anterior, os dados gravados não passaram na validação.
               Nada foi enviado para lugar nenhum. Apague o save corrompido e monte um dezembro novo.
             </p>
             <button
@@ -216,7 +216,7 @@ export default function App() {
                 <div className="grid gap-3 rounded-2xl border border-floresta-900/20 bg-white p-4 shadow-sm sm:grid-cols-4">
                   <div>
                     <p className="text-xs font-bold uppercase tracking-wide text-stone-500">Turno {jogo.turno} de {TOTAL_TURNOS}</p>
-                    <p className="text-lg font-bold text-floresta-900">Dias {dias[0]}–{dias[1]} de dezembro</p>
+                    <p className="text-lg font-bold text-floresta-900">Dias {dias[0]}-{dias[1]} de dezembro</p>
                     <Barra valor={jogo.turno} maximo={TOTAL_TURNOS} cor="bg-floresta-700" />
                   </div>
                   <div>
@@ -241,7 +241,7 @@ export default function App() {
                 {ultimoTurno && (
                   <p className="rounded-xl border border-dourado-600/40 bg-dourado-100 px-4 py-2 text-sm text-stone-800">
                     Dia anterior: contas do mês de {formatarBRL(ultimoTurno.contasDoMesCentavos)}
-                    {ultimoTurno.contasUsaramReserva ? ' — o saldo não cobriu e o mês tirou dinheiro dos seus baldes.' : ' pagas com o saldo.'}
+                    {ultimoTurno.contasUsaramReserva ? ', o saldo não cobriu e o mês tirou dinheiro dos seus baldes.' : ' pagas com o saldo.'}
                     {jogo.segundaParcelaRecebida && jogo.turno === TOTAL_TURNOS && ' A 2ª parcela do 13º caiu hoje (20 de dezembro).'}
                   </p>
                 )}
@@ -360,12 +360,11 @@ export default function App() {
         <div className="mx-auto max-w-5xl px-4 text-sm leading-relaxed text-stone-600">
           <p>
             Décimo-Terceiro é um jogo educativo. Os valores de golpe e de contas são valores de jogo. O cálculo do
-            13º segue a Lei 4.090/1962, com a tabela do IRRF simplificada — a tabela vigente está no site da Receita
+            13º segue a Lei 4.090/1962, com a tabela do IRRF simplificada, a tabela vigente está no site da Receita
             Federal. O jogo é 100% local: nada sai do seu aparelho, não há conta nem rastreamento.
           </p>
           <p className="mt-2">
-            Se você recebeu uma mensagem suspeita de verdade: não clique, não responda, e confira no canal oficial —
-            digitado por você. Em caso de prejuízo, registre um boletim de ocorrência e avise o banco.
+            Se você recebeu uma mensagem suspeita de verdade: não clique, não responda, e confira no canal oficial, digitado por você. Em caso de prejuízo, registre um boletim de ocorrência e avise o banco.
           </p>
         </div>
       </footer>
@@ -391,15 +390,15 @@ function Setup(props: {
         <h2 className="font-display text-2xl font-bold text-floresta-900">Monte o seu dezembro</h2>
         <p className="mt-1 text-sm leading-relaxed text-stone-600">
           Primeiro, o seu 13º: informe o salário e os meses trabalhados em 2026. O jogo calcula as duas parcelas
-          como manda a lei — e o saldo inicial de dezembro é o salário do mês + a 1ª parcela (a 2ª cai no dia 20).
+          como manda a lei, e o saldo inicial de dezembro é o salário do mês + a 1ª parcela (a 2ª cai no dia 20).
         </p>
         {salvoExiste ? (
           <p className="mt-3 rounded-lg bg-floresta-100 px-3 py-2 text-sm text-floresta-950">
-            Você tem um jogo salvo neste aparelho — ele continua de onde parou. Começar um novo apaga o salvo.
+            Você tem um jogo salvo neste aparelho, ele continua de onde parou. Começar um novo apaga o salvo.
           </p>
         ) : (
           <p data-estado="vazio" className="mt-3 rounded-lg border border-dashed border-floresta-900/30 bg-creme-50 px-3 py-2 text-sm text-stone-700">
-            Nenhum jogo salvo neste aparelho ainda. Monte o seu dezembro abaixo e toque em “Começar dezembro” — o progresso fica guardado só aqui.
+            Nenhum jogo salvo neste aparelho ainda. Monte o seu dezembro abaixo e toque em “Começar dezembro”, o progresso fica guardado só aqui.
           </p>
         )}
         <div className="mt-4 space-y-4">
@@ -468,7 +467,7 @@ function Setup(props: {
         <p className="mt-1 text-sm leading-relaxed text-stone-800">
           Você começa dezembro com o salário do mês + a 1ª parcela na conta, uma dívida de {formatarBRL(90000)} no cartão (com juros de
           5% por turno) e janeiro batendo na porta: IPVA, IPTU e material escolar somam {formatarBRL(JANEIRO_TOTAL_CENTAVOS)}.
-          Em 10 dias, 8 golpes vão tentar levar o seu dinheiro — e cada um deles traz os sinais explicados em linguagem
+          Em 10 dias, 8 golpes vão tentar levar o seu dinheiro, e cada um deles traz os sinais explicados em linguagem
           simples. No fim, o seu janeiro depende das escolhas de dezembro.
         </p>
       </div>
@@ -530,10 +529,10 @@ function ComoJogar() {
       <div className="rounded-2xl border border-floresta-900/20 bg-white p-5 shadow-sm">
         <h2 className="font-display text-2xl font-bold text-floresta-900">Como jogar</h2>
         <ol className="mt-3 list-decimal space-y-2 pl-5 text-base leading-relaxed text-stone-800">
-          <li><strong>Monte o seu dezembro:</strong> informe o salário e os meses trabalhados. O jogo calcula o seu 13º de verdade — 1ª parcela na conta, 2ª no dia 20.</li>
+          <li><strong>Monte o seu dezembro:</strong> informe o salário e os meses trabalhados. O jogo calcula o seu 13º de verdade, 1ª parcela na conta, 2ª no dia 20.</li>
           <li><strong>Resolva o evento do dia:</strong> em cada um dos 10 dias chega uma mensagem, uma ligação ou um anúncio. Leia com calma: 8 deles são golpes. A escolha certa evita a perda e vale pontos.</li>
-          <li><strong>Distribua o dinheiro:</strong> depois do evento, divida o saldo entre dívidas, contas de janeiro, presentes (com teto) e reserva. O que sobrar fica na conta — e paga as contas do mês ao fechar o dia.</li>
-          <li><strong>Feche o dia:</strong> as contas do mês são descontadas e a dívida que restou cresce 5%. Se o saldo não cobrir o mês, o jogo tira dos seus baldes — e avisa.</li>
+          <li><strong>Distribua o dinheiro:</strong> depois do evento, divida o saldo entre dívidas, contas de janeiro, presentes (com teto) e reserva. O que sobrar fica na conta, e paga as contas do mês ao fechar o dia.</li>
+          <li><strong>Feche o dia:</strong> as contas do mês são descontadas e a dívida que restou cresce 5%. Se o saldo não cobrir o mês, o jogo tira dos seus baldes, e avisa.</li>
           <li><strong>Chegue a janeiro:</strong> no fim, o resultado depende de quanto de janeiro está coberto, das dívidas, da reserva e de quantos golpes você evitou. São 5 finais diferentes.</li>
         </ol>
       </div>
@@ -546,7 +545,7 @@ function ComoJogar() {
           <li className="flex justify-between gap-2 border-t border-stone-200 pt-1"><span className="font-bold">Total</span><span className="font-bold">{formatarBRL(JANEIRO_TOTAL_CENTAVOS)}</span></li>
         </ul>
         <p className="mt-3 text-sm leading-relaxed text-stone-600">
-          Os valores são do cenário do jogo. Na vida real, o IPVA e o IPTU variam por estado, cidade e veículo — e o
+          Os valores são do cenário do jogo. Na vida real, o IPVA e o IPTU variam por estado, cidade e veículo, e o
           material escolar, por escola. A lição é a mesma: janeiro tem conta marcada, e dezembro é quando se guarda
           o dinheiro dela.
         </p>
@@ -555,7 +554,7 @@ function ComoJogar() {
         <h2 className="font-display text-xl font-bold text-stone-900">A regra de ouro contra golpe</h2>
         <p className="mt-1 text-base leading-relaxed text-stone-800">
           Ninguém que precisa do seu dinheiro te manda link, te liga pedindo senha ou te cobra taxa para entregar
-          prêmio. Quando a mensagem pede pressa, dado ou pagamento, pare: confira no canal oficial — digitado por
+          prêmio. Quando a mensagem pede pressa, dado ou pagamento, pare: confira no canal oficial, digitado por
           você, nunca pelo link da mensagem.
         </p>
       </div>
@@ -567,9 +566,9 @@ function Golpes() {
   return (
     <div className="space-y-5">
       <div className="rounded-2xl border border-floresta-900/20 bg-white p-5 shadow-sm">
-        <h2 className="font-display text-2xl font-bold text-floresta-900">Os 8 golpes do jogo — e os sinais de cada um</h2>
+        <h2 className="font-display text-2xl font-bold text-floresta-900">Os 8 golpes do jogo, e os sinais de cada um</h2>
         <p className="mt-1 text-sm leading-relaxed text-stone-600">
-          Estude antes de jogar — ou depois, para fixar. Cada golpe mostra a mensagem como ela chega e os sinais
+          Estude antes de jogar, ou depois, para fixar. Cada golpe mostra a mensagem como ela chega e os sinais
           explicados em linguagem simples.
         </p>
       </div>
