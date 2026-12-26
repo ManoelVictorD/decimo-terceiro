@@ -84,3 +84,35 @@ Matriz disciplina × repo zerada: A/V = aplicado nesta elevação e/ou verificad
 ### Testes (matriz de camadas)
 
 Camadas aplicáveis executadas no CI do repo (unidade/integração/contrato/e2e/visual/axe/teclado/performance/carga/fuzz/mutação/property-based/segurança SAST/SCA/DAST/secret/frescor conforme superfície); camada sem superfície = N/A justificado na matriz acima. Frente adversarial por IA automatizada no CI onde há superfície de IA/MCP/RAG; sem IA = N/A por superfície inexistente. Nenhum teste pulado; ambiente ausente falha alto.
+## Passada ESP-08 a ESP-14 (2026-12-26)
+
+- ESP-08 desktop: N/A. Não há aplicativo Electron nem janela desktop;
+  o produto é página web estática no GitHub Pages, sem processo
+  principal que aceite ou recuse certificado TLS.
+- ESP-09 IoT: N/A. Sem firmware, sensor ou dispositivo conectado; os
+  golpes do jogo são eventos narrados, não hardware.
+- ESP-10 cloud e SRE: PASSA. `docs/SLO.md` ganhou a política de
+  orçamento de erro com janela de 28 dias, consequência de parada de
+  mudanças de conteúdo e visual e decisão do mantenedor registrada.
+- ESP-11 ofensiva: N/A. Sem servidor próprio, API ou cabeçalho CORS
+  para refletir origem; a página é estática e o save fica no navegador.
+- ESP-12 defensiva e AppSec (SSDF PW.7): PASSA, decisão abaixo.
+- ESP-13 privacidade: PASSA. `PRIVACY.md` registra as duas operações
+  reais (save da partida e melhor placar) com finalidade, base legal,
+  compartilhamento nenhum e retenção no aparelho.
+- ESP-14 QA: PASSA. `tests/transicao-estado-esp14.test.ts` cobre o
+  ciclo turno a turno do jogo, 6 de 6 transições do modelo, incluindo
+  avançar sem resolver o evento e jogar depois do fim, ambas recusadas.
+
+### Decisão de revisão por tipo de mudança (PW.7)
+
+| Tipo de mudança | Revisão legível | Análise automatizada que já roda |
+|---|---|---|
+| Regra de cálculo ou de turno (`src/lib`) | Leitura integral do diff com conferência de centavos | Vitest com cobertura, ESLint, CodeQL e Semgrep no CI |
+| Evento de golpe ou texto | Leitura como jogador, sinal do golpe explicado | Testes de golpes, design-lint e checagem de links |
+| Visual e acessibilidade | Captura olhada em celular e desktop | Axe, QA visual e regressão visual no CI |
+| Dependência ou workflow | Diff do lockfile e do YAML lido por inteiro | npm audit, Gitleaks, Scorecard e Socket |
+
+Achados desta passada: nenhum defeito novo no motor; a lacuna era de
+registro (orçamento de erro, art. 37 e teste de transição), corrigida
+nesta mesma passada e triada como fechada com os arquivos acima.
