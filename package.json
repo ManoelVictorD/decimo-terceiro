@@ -37,7 +37,7 @@
   "name": "decimo-terceiro",
   "overrides": {
     "glob": "^14.0.6",
-    "minimatch": "^11.0.8",
+    "minimatch": "^11.0.31",
     "tinypool": "2.2.0"
   },
   "private": true,
